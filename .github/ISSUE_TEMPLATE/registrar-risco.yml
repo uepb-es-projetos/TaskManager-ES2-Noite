@@ -1,0 +1,114 @@
+name: Cadastrar Novo Risco
+description: Formulário para registrar um risco na matriz compartilhada do projeto (visível para toda a equipe e professora).
+title: "[Risco] "
+labels: ["risco"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Cadastro Compartilhado de Riscos do Projeto
+        **Disciplina:** Engenharia de Software II — Turma da Noite (UEPB)  
+        Qualquer integrante da equipe com conta no GitHub pode cadastrar riscos aqui. Assim que você clicar em **Create**, o risco ficará visível para toda a equipe e para a professora no painel online.
+
+        ### Chance de acontecer (Probabilidade)
+        - **10% (Muito baixa):** Incerteza mínima; a equipe domina o assunto.
+        - **30% (Baixa):** Podem surgir pequenas dúvidas, facilmente resolvidas.
+        - **50% (Média):** Incerteza moderada sobre tecnologia, requisitos ou prazos.
+        - **70% (Alta):** Tarefa complexa, tecnologia nova ou dependência externa.
+        - **90% (Muito alta):** Quase certeza de problema caso não haja mitigação.
+
+        ### Gravidade para o projeto (Impacto)
+        - **Muito Baixo:** Ajuste simples e rápido, sem atrasos.
+        - **Baixo:** Pequeno retrabalho em partes secundárias.
+        - **Moderado:** Atrasa uma entrega parcial ou exige refatoração.
+        - **Alto:** Prejudica funcionalidade essencial ou compromete o prazo.
+        - **Muito Alto:** Impede o funcionamento do sistema ou inviabiliza a entrega.
+
+  - type: dropdown
+    id: equipe
+    attributes:
+      label: Equipe / Projeto
+      description: Selecione o projeto correspondente à sua equipe.
+      options:
+        - P1 - Conecta Serviços (Equipe E4)
+        - P2 - GetFreela (Equipe Getfreela)
+        - P3 - MapVagas
+        - P4 - UEPB Connect
+        - P5 - Orama
+        - P6 - Monitoramento de Vagas (Super Poderosas)
+    validations:
+      required: true
+
+  - type: textarea
+    id: risco
+    attributes:
+      label: Risco (O que pode dar errado)
+      description: Descreva de forma clara o risco identificado.
+      placeholder: "Exemplo: Falha na busca por localização ou incompatibilidade em diferentes aparelhos Android."
+    validations:
+      required: true
+
+  - type: textarea
+    id: causa_consequencia
+    attributes:
+      label: Causa e consequência
+      description: Por que isso pode acontecer e qual o impacto no projeto se acontecer?
+      placeholder: "Exemplo: Sem filtro preciso por bairro e testes em dispositivos reais, o cliente não encontra prestadores próximos."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: probabilidade
+    attributes:
+      label: Probabilidade (Chance de acontecer)
+      description: Selecione a chance estimada.
+      options:
+        - "10%"
+        - "30%"
+        - "50%"
+        - "70%"
+        - "90%"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto (Gravidade para o projeto)
+      description: Se acontecer, o quanto atrapalha o projeto?
+      options:
+        - Muito Baixo
+        - Baixo
+        - Moderado
+        - Alto
+        - Muito Alto
+    validations:
+      required: true
+
+  - type: textarea
+    id: justificativa
+    attributes:
+      label: Justificativa da escolha
+      description: Explique brevemente o motivo da probabilidade e do impacto escolhidos.
+      placeholder: "Exemplo: Funcionalidade central do aplicativo para conectar prestadores e contratantes em Patos-PB."
+    validations:
+      required: true
+
+  - type: textarea
+    id: resposta
+    attributes:
+      label: Ação preventiva / Resposta ao risco
+      description: O que a equipe fará para evitar o problema ou reduzir o impacto.
+      placeholder: "Exemplo: Definir lista padronizada de bairros e validar o fluxo em testes antes da entrega."
+    validations:
+      required: true
+
+  - type: input
+    id: responsavel
+    attributes:
+      label: Responsável pelo acompanhamento
+      description: Nome ou função do integrante que acompanhará este risco.
+      placeholder: "Exemplo: Nome do integrante (PO / QA / Dev)"
+    validations:
+      required: true
