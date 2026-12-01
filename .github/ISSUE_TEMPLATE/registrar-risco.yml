@@ -1,5 +1,5 @@
 name: Cadastrar Novo Risco
-description: Formulário para registrar um risco na matriz compartilhada do projeto (visível para toda a equipe e professora).
+description: Formulário para registrar um risco na matriz do projeto.
 title: "[Risco] "
 labels: ["risco"]
 
@@ -7,9 +7,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Cadastro Compartilhado de Riscos do Projeto
+        ## Registro de Risco do Projeto
         **Disciplina:** Engenharia de Software II — Turma da Noite (UEPB)  
-        Qualquer integrante da equipe com conta no GitHub pode cadastrar riscos aqui. Assim que você clicar em **Create**, o risco ficará visível para toda a equipe e para a professora no painel online.
+        Preencha os campos abaixo e clique em **Create** para registrar este risco na matriz do projeto.
 
         ### Chance de acontecer (Probabilidade)
         - **10% (Muito baixa):** Incerteza mínima; a equipe domina o assunto.
