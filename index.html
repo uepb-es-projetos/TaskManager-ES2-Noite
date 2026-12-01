@@ -1119,12 +1119,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P1",
-      "risco": "Divergência na padronização de bairros e localização na busca de prestadores em Patos-PB",
-      "causaConsequencia": "Digitação livre de bairros ou ausência de alternativa ao GPS pode impedir contratantes de encontrarem prestadores autônomos disponíveis na sua região.",
+      "risco": "Dificuldade na busca por bairro por causa de nomes digitados de forma diferente",
+      "causaConsequencia": "Se o prestador digitar \"Centro\" e outro abreviar ou errar a grafia, o cliente não encontra o serviço na pesquisa.",
       "probabilidade": "50%",
-      "impacto": "Alto",
-      "nivel": "Alto",
-      "resposta": "Padronizar a lista de bairros de Patos-PB nos filtros de busca e validar o fluxo completo em dispositivos Android antes da entrega.",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Usar uma lista fixa de bairros de Patos-PB no cadastro e no filtro de busca para evitar erro de digitação.",
       "responsavel": "Marcelo Alisson (Backend) e Gabriel Alves (QA)",
       "isExample": true
     }
@@ -1133,13 +1133,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P2",
-      "risco": "Falta de confirmação rápida de turnos temporários gerando ausência no atendimento",
-      "causaConsequencia": "Como as demandas envolvem eventos e substituições curtas, notificações ou status ambíguos podem deixar pequenos estabelecimentos sem trabalhador confirmado.",
+      "risco": "Vaga temporária continuar aparecendo como aberta depois que um trabalhador já foi confirmado",
+      "causaConsequencia": "Sem atualizar o status do turno automaticamente após o aceite, outros usuários se candidatam para uma vaga já fechada.",
       "probabilidade": "50%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Implementar fluxo explícito de aceite/recusa do turno com prazo de confirmação e histórico de disponibilidade atualizado.",
-      "responsavel": "José Antônio Ramos (PO) e Edicarlos Januario Sales (QA)",
+      "resposta": "Alterar o status do turno para \"Preenchido\" ao confirmar o freela e testar o fluxo com duas contas.",
+      "responsavel": "José Antônio Ramos (PO) e Edicarlos Januario (QA)",
       "isExample": true
     }
   ],
@@ -1147,13 +1147,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P3",
-      "risco": "Coordenadas imprecisas de vagas ou lentidão ao exibir marcadores no mapa interativo",
-      "causaConsequencia": "Endereços incompletos de empresas locais ou excesso de pinos carregados sem agrupamento podem prejudicar a visualização das vagas no celular.",
+      "risco": "Pino da vaga não aparecer no mapa por falta de endereço completo no cadastro",
+      "causaConsequencia": "Quando uma vaga é cadastrada sem endereço válido ou coordenada, a tela do mapa pode falhar ao listar as oportunidades.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Validar endereço/coordenadas no cadastro de vaga e testar a performance do mapa publicado no Vercel em múltiplas resoluções.",
-      "responsavel": "Gustavo Victor Ferreira Silva (Frontend) e Delyan Alves Ribeiro (Backend)",
+      "resposta": "Validar o endereço no formulário da vaga e manter a lista lateral funcionando mesmo se faltar coordenada no mapa.",
+      "responsavel": "Gustavo Victor (Frontend) e Murilo Vital (QA)",
       "isExample": true
     }
   ],
@@ -1161,13 +1161,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P4",
-      "risco": "Falta de controle de permissões ou moderação na publicação de oportunidades acadêmicas",
-      "causaConsequencia": "Sem diferenciação clara entre contas de estudantes e coordenadores, vagas desatualizadas ou inválidas podem ser exibidas no portal da UEPB.",
+      "risco": "Erro nas permissões de tela entre conta de estudante e conta de coordenador",
+      "causaConsequencia": "Estudante conseguir abrir tela de publicar oportunidade ou coordenador não conseguir editar suas divulgações.",
       "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Definir perfis de acesso distintos (discente e coordenador) e incluir status e validade nas oportunidades cadastradas.",
-      "responsavel": "Nixon Alves / Equipe UEPB Connect",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Separar o tipo de perfil no login desde o início e testar todas as rotas com os dois tipos de usuário.",
+      "responsavel": "Equipe UEPB Connect",
       "isExample": true
     }
   ],
@@ -1175,13 +1175,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P5",
-      "risco": "Instabilidade ou limite de uso na API de análise de compatibilidade currículo x vaga (ATS + IA)",
-      "causaConsequencia": "Bloqueios em portais externos ou falhas/latência na API de IA podem impedir a geração do score de compatibilidade e atrasar o fluxo de aplicação.",
+      "risco": "API gratuita de IA atingir limite de uso ou falhar durante a apresentação do projeto",
+      "causaConsequencia": "Planos gratuitos bloqueiam várias requisições seguidas e podem deixar a análise currículo x vaga indisponível na aula.",
       "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Disponibilizar entrada manual de descrição de vaga como fallback e monitorar cotas e timeouts da API de IA desde as primeiras sprints.",
-      "responsavel": "Thiago Monteiro de Sousa (Tech Lead) e Lucas Lima Dantas (Qualidade)",
+      "resposta": "Tratar falhas da API com aviso claro na tela e deixar uma comparação simples por palavras-chave como plano B.",
+      "responsavel": "Thiago Monteiro (Tech Lead) e Lucas Lima (Qualidade)",
       "isExample": true
     }
   ],
@@ -1189,13 +1189,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P6",
-      "risco": "Mudança de estrutura nas fontes externas interrompendo o monitoramento automático de vagas",
-      "causaConsequencia": "Alterações de HTML/API nos sites monitorados ou bloqueios anti-bot podem fazer com que o agregador deixe de capturar novas vagas e enviar alertas.",
+      "risco": "Dificuldade para puxar vagas automaticamente de outros sites sem bloqueio",
+      "causaConsequencia": "Portais externos mudam o código da página ou bloqueiam acessos automáticos, deixando o sistema sem vagas novas.",
       "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Isolar os coletores por fonte externa, registrar falhas automaticamente em log e priorizar APIs/feeds estáveis na coleta.",
-      "responsavel": "Gabriel Arcanjo (PO) e Artur Santos Carneiro (QA)",
+      "resposta": "Priorizar APIs públicas ou fontes abertas de vagas e manter um cadastro manual de backup para testar e apresentar.",
+      "responsavel": "Gabriel Arcanjo (PO) e Artur Santos (QA)",
       "isExample": true
     }
   ]
