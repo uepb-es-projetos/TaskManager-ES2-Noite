@@ -1119,13 +1119,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P1",
-      "risco": "Dificuldade na busca por bairro por causa de nomes digitados de forma diferente",
-      "causaConsequencia": "Se o prestador digitar \"Centro\" e outro abreviar ou errar a grafia, o cliente não encontra o serviço na pesquisa.",
+      "risco": "Curva de aprendizado nas tecnologias mobile e busca por localização atrasar funcionalidades prioritárias",
+      "causaConsequencia": "Dificuldades técnicas com a stack escolhida ou permissões de localização podem impedir que o aplicativo funcione a tempo da entrega.",
       "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Usar uma lista fixa de bairros de Patos-PB no cadastro e no filtro de busca para evitar erro de digitação.",
-      "responsavel": "Marcelo Alisson (Backend) e Gabriel Alves (QA)",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Priorizar o fluxo essencial com filtro simples por bairro e serviço e validar um protótipo técnico da tecnologia mobile logo no início.",
+      "responsavel": "João Gabriel (PO / Fullstack) e Gabriel Alves (QA)",
       "isExample": true
     }
   ],
@@ -1133,12 +1133,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P2",
-      "risco": "Vaga temporária continuar aparecendo como aberta depois que um trabalhador já foi confirmado",
-      "causaConsequencia": "Sem atualizar o status do turno automaticamente após o aceite, outros usuários se candidatam para uma vaga já fechada.",
+      "risco": "Atraso na integração entre as telas de estabelecimento e trabalhador comprometer o fluxo de confirmação de turnos",
+      "causaConsequencia": "Se cada integrante desenvolver sua parte sem alinhamento contínuo, gargalos de API e interface aparecem perto do prazo final.",
       "probabilidade": "50%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Alterar o status do turno para \"Preenchido\" ao confirmar o freela e testar o fluxo com duas contas.",
+      "resposta": "Organizar entregas curtas por fluxo completo (criar turno + aceitar turno) e acompanhar semanalmente o que precisa ser priorizado.",
       "responsavel": "José Antônio Ramos (PO) e Edicarlos Januario (QA)",
       "isExample": true
     }
@@ -1147,13 +1147,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P3",
-      "risco": "Pino da vaga não aparecer no mapa por falta de endereço completo no cadastro",
-      "causaConsequencia": "Quando uma vaga é cadastrada sem endereço válido ou coordenada, a tela do mapa pode falhar ao listar as oportunidades.",
+      "risco": "Dificuldade técnica na integração com biblioteca de mapas e hospedagem atrasar outras funcionalidades",
+      "causaConsequencia": "Problemas ao configurar o mapa em produção podem consumir o tempo planejado para concluir candidaturas e filtros.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Validar o endereço no formulário da vaga e manter a lista lateral funcionando mesmo se faltar coordenada no mapa.",
-      "responsavel": "Gustavo Victor (Frontend) e Murilo Vital (QA)",
+      "resposta": "Testar o mapa publicado logo nas primeiras semanas e manter uma visualização em lista funcionando independente do mapa.",
+      "responsavel": "Vitor Emanuel (PO) e Gustavo Victor (Frontend)",
       "isExample": true
     }
   ],
@@ -1161,12 +1161,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P4",
-      "risco": "Erro nas permissões de tela entre conta de estudante e conta de coordenador",
-      "causaConsequencia": "Estudante conseguir abrir tela de publicar oportunidade ou coordenador não conseguir editar suas divulgações.",
+      "risco": "Falta de priorização clara entre perfil de estudante, coordenador e eventos dentro do tempo limitado do semestre",
+      "causaConsequencia": "Tentar entregar todas as visões e categorias ao mesmo tempo aumenta o risco de deixar fluxos inacabados ou sem controle de acesso.",
       "probabilidade": "50%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Separar o tipo de perfil no login desde o início e testar todas as rotas com os dois tipos de usuário.",
+      "resposta": "Priorizar no GitHub Projects o cadastro e exibição de estágios e bolsas por perfil, deixando eventos e melhorias para depois.",
       "responsavel": "Equipe UEPB Connect",
       "isExample": true
     }
@@ -1175,13 +1175,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P5",
-      "risco": "API gratuita de IA atingir limite de uso ou falhar durante a apresentação do projeto",
-      "causaConsequencia": "Planos gratuitos bloqueiam várias requisições seguidas e podem deixar a análise currículo x vaga indisponível na aula.",
+      "risco": "Dependência de API externa de IA e coleta automática de vagas atrasar ou falhar na entrega do sistema funcional",
+      "causaConsequencia": "Integrações externas têm limites de uso e maior dificuldade técnica; falhas perto do prazo comprometem a demonstração do projeto.",
       "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Tratar falhas da API com aviso claro na tela e deixar uma comparação simples por palavras-chave como plano B.",
-      "responsavel": "Thiago Monteiro (Tech Lead) e Lucas Lima (Qualidade)",
+      "resposta": "Priorizar primeiro o acompanhamento de candidaturas e comparação simples por palavras-chave, usando a IA como incremento com plano B.",
+      "responsavel": "Natan Alencar (PO) e Thiago Monteiro (Tech Lead)",
       "isExample": true
     }
   ],
@@ -1189,12 +1189,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P6",
-      "risco": "Dificuldade para puxar vagas automaticamente de outros sites sem bloqueio",
-      "causaConsequencia": "Portais externos mudam o código da página ou bloqueiam acessos automáticos, deixando o sistema sem vagas novas.",
+      "risco": "Tentar integrar muitas fontes externas de vagas e plano freemium desde o início estourar o prazo disponível",
+      "causaConsequencia": "Monitorar vários sites externos exige mais desenvolvimento e testes; sem recortar o escopo, o sistema principal pode não ficar funcional.",
       "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Priorizar APIs públicas ou fontes abertas de vagas e manter um cadastro manual de backup para testar e apresentar.",
+      "resposta": "Limitar o escopo inicial a poucas fontes estáveis de vagas e notificações básicas, deixando freemium e novas fontes como prioridade secundária.",
       "responsavel": "Gabriel Arcanjo (PO) e Artur Santos (QA)",
       "isExample": true
     }
