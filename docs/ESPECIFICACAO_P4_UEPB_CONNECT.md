@@ -9,7 +9,7 @@
   - Italo Dias
   - Kaua Dalysson
   - Laryssa Medeiros
-  - Murilo Xavier
+  - Murilo Xavier (PO)
   - Nixon Alves
 
 ## Contexto e Público-Alvo

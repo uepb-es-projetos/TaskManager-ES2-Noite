@@ -46,8 +46,8 @@ const REPO_CONFIG = {
       "id": "P4",
       "name": "UEPB Connect",
       "description": "Plataforma para centralização de oportunidades acadêmicas e profissionais (estágios, bolsas, projetos e eventos) para estudantes e coordenadores da UEPB.",
-      "po": "Equipe UEPB Connect",
-      "integrantes": "Italo Dias, Kaua Dalysson, Laryssa Medeiros, Murilo Xavier, Nixon Alves",
+      "po": "Murilo Xavier",
+      "integrantes": "Murilo Xavier (PO), Italo Dias, Kaua Dalysson, Laryssa Medeiros, Nixon Alves",
       "prototipo": "https://www.figma.com/make/xNbvUCvsn9bNgy0dnaltlV/Transformar-Telas-em-Prot%C3%B3tipos?t=T2nLVcRog9IoAqrA-1",
       "projects": "https://github.com/users/alvesx77/projects/5",
       "doc": "docs/ESPECIFICACAO_P4_UEPB_CONNECT.md",
@@ -130,7 +130,7 @@ const REPO_CONFIG = {
         "impacto": "Alto",
         "nivel": "Alto",
         "resposta": "Priorizar no GitHub Projects o cadastro e exibição de estágios e bolsas por perfil, deixando eventos e melhorias para depois.",
-        "responsavel": "Equipe UEPB Connect",
+        "responsavel": "Murilo Xavier (PO) e equipe",
         "isExample": true
       }
     ],
