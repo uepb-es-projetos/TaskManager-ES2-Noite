@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-01T17:17:05.937Z",
-  "total": 2,
+  "updatedAt": "2026-12-01T17:18:10.784Z",
+  "total": 3,
   "issues": [
+    {
+      "number": 4,
+      "title": "[P5] Dessincronização de vagas (vaga fechada exibida como aberta)",
+      "body": "### Equipe / Projeto\n\nP5 - Orama\n\n### Risco (O que pode dar errado)\n\nDessincronização de vagas: o sistema exibir como aberta uma vaga que já foi fechada ou removida na plataforma de origem.\n\n### Causa e consequência\n\nA vaga é coletada uma vez e pode ser encerrada poucas horas depois; sem atualização, o usuário perde tempo se candidatando a vagas inexistentes e o sistema perde credibilidade.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nVagas são encerradas com frequência e sem aviso (probabilidade alta); o problema não derruba o sistema, mas prejudica a experiência e a confiança do usuário (impacto moderado).\n\n### Ação preventiva / Resposta ao risco\n\nSincronizar os dados das vagas pelo menos 2 vezes por dia (a cada 12 horas e a cada 24 horas), verificando o status na plataforma de origem e marcando como fechadas as vagas que não estiverem mais disponíveis.\n\n### Responsável pelo acompanhamento\n\nThiago Monteiro (Tech Lead)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/4",
+      "created_at": "2026-12-01T17:17:50Z",
+      "updated_at": "2026-12-01T17:17:50Z",
+      "user": {
+        "login": "Thiagooms"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 3,
       "title": "[P5] Banimento pelas plataformas de vagas por excesso de requisições",
