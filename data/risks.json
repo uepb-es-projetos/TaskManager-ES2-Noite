@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-01T17:18:44.290Z",
-  "total": 4,
+  "updatedAt": "2026-12-01T17:19:18.270Z",
+  "total": 5,
   "issues": [
+    {
+      "number": 6,
+      "title": "[P5] Vazamento de dados pessoais dos candidatos (LGPD)",
+      "body": "### Equipe / Projeto\n\nP5 - Orama\n\n### Risco (O que pode dar errado)\n\nVazamento ou uso indevido de dados pessoais dos candidatos (currículos, contatos e histórico de candidaturas), em desacordo com a LGPD.\n\n### Causa e consequência\n\nO sistema armazena currículos e dados pessoais e os processa com IA externa; falhas de segurança ou envio de dados sensíveis a terceiros podem gerar sanções legais e perda de confiança dos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nCom boas práticas a chance é baixa, mas o sistema lida com dados pessoais sensíveis (probabilidade baixa); um incidente teria consequências legais e de reputação graves (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nColetar apenas os dados necessários, criptografar dados sensíveis, exigir autenticação e controle de acesso, solicitar consentimento explícito no cadastro e anonimizar o currículo antes de enviá-lo à API de IA.\n\n### Responsável pelo acompanhamento\n\nNatan Alencar (PO) e Thiago Monteiro (Tech Lead)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/6",
+      "created_at": "2026-12-01T17:18:41Z",
+      "updated_at": "2026-12-01T17:18:41Z",
+      "user": {
+        "login": "Thiagooms"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 5,
       "title": "[P5] Mudança na estrutura das plataformas de vagas quebrar a coleta",
