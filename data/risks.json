@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-01T17:16:24.526Z",
-  "total": 1,
+  "updatedAt": "2026-12-01T17:17:05.937Z",
+  "total": 2,
   "issues": [
+    {
+      "number": 3,
+      "title": "[P5] Banimento pelas plataformas de vagas por excesso de requisições",
+      "body": "### Equipe / Projeto\n\nP5 - Orama\n\n### Risco (O que pode dar errado)\n\nBanimento ou bloqueio do sistema pelas plataformas de vagas (ex.: LinkedIn) por excesso de requisições, sendo identificado como bot.\n\n### Causa e consequência\n\nSe cada busca de usuário disparar requisições às plataformas, o volume de acessos cresce e aciona mecanismos anti-bot; com o bloqueio, a coleta de vagas para e o sistema fica sem vagas novas para os usuários.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nPlataformas como o LinkedIn têm políticas rígidas contra automação (probabilidade média); sem coleta de vagas a funcionalidade principal deixa de funcionar (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nRotina de coleta agendada: a cada 24 horas um job do sistema roda em cada plataforma individualmente, fazendo uma única coleta de um número limite de vagas publicadas naquele dia. Os usuários não disparam requisições às plataformas; eles filtram as vagas já armazenadas no nosso banco para encontrar as que se encaixam no que procuram.\n\n### Responsável pelo acompanhamento\n\nThiago Monteiro (Tech Lead)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/3",
+      "created_at": "2026-12-01T17:16:59Z",
+      "updated_at": "2026-12-01T17:16:59Z",
+      "user": {
+        "login": "Thiagooms"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 2,
       "title": "[P5] Dependência de API externa de IA e coleta automática de vagas",
