@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-01T17:18:10.784Z",
-  "total": 3,
+  "updatedAt": "2026-12-01T17:18:44.290Z",
+  "total": 4,
   "issues": [
+    {
+      "number": 5,
+      "title": "[P5] Mudança na estrutura das plataformas de vagas quebrar a coleta",
+      "body": "### Equipe / Projeto\n\nP5 - Orama\n\n### Risco (O que pode dar errado)\n\nMudança na estrutura das plataformas de vagas (layout/HTML ou API) quebrar a coleta automática.\n\n### Causa e consequência\n\nLinkedIn, Indeed e outras plataformas alteram seu HTML ou API sem aviso prévio; o scraper deixa de extrair os campos corretamente e nenhuma vaga nova entra no sistema até a correção.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nMudanças de layout são comuns e fora do controle da equipe (probabilidade média); sem coleta, a funcionalidade central fica sem dados (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nImplementar um adaptador isolado por plataforma, com testes automatizados e alerta quando a coleta diária retornar vazia ou com campos faltando; priorizar APIs oficiais ou feeds RSS quando disponíveis, reduzindo a dependência de scraping.\n\n### Responsável pelo acompanhamento\n\nThiago Monteiro (Tech Lead)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/5",
+      "created_at": "2026-12-01T17:18:15Z",
+      "updated_at": "2026-12-01T17:18:15Z",
+      "user": {
+        "login": "Thiagooms"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 4,
       "title": "[P5] Dessincronização de vagas (vaga fechada exibida como aberta)",
