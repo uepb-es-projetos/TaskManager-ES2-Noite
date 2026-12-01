@@ -197,7 +197,7 @@ const MASTER_CSS = `
     --uepb-black: #111111;
     --uepb-black-soft: #262626;
 
-    --bg-page: #F7F7F7;
+    --bg-page: #FFFFFF;
     --bg-surface: #FFFFFF;
 
     --border-subtle: #E5E5E5;
@@ -205,8 +205,8 @@ const MASTER_CSS = `
     --border-strong: #A3A3A3;
 
     --text-primary: #111111;
-    --text-secondary: #333333;
-    --text-muted: #555555;
+    --text-secondary: #222222;
+    --text-muted: #444444;
 
     --risk-low-bg: #F0FDF4;
     --risk-low-border: #BBF7D0;
@@ -243,16 +243,15 @@ const MASTER_CSS = `
   }
 
   .inst-topbar {
-    background-color: #111111;
-    color: #A3A3A3;
+    background-color: var(--uepb-red);
+    color: #FFFFFF;
     font-size: 11px;
-    border-bottom: 2px solid var(--uepb-red);
   }
 
   .inst-topbar-inner {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 6px 24px;
+    padding: 7px 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -264,7 +263,7 @@ const MASTER_CSS = `
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: #E5E5E5;
+    color: #FFFFFF;
     font-size: 11px;
   }
 
@@ -283,7 +282,7 @@ const MASTER_CSS = `
     text-transform: uppercase;
   }
 
-  .topbar-sep { color: #555555; user-select: none; }
+  .topbar-sep { color: rgba(255, 255, 255, 0.6); user-select: none; }
 
   .topbar-btn-refresh {
     font-size: 11px;
@@ -535,8 +534,8 @@ const MASTER_CSS = `
   .team-tag-pill {
     font-size: 11px;
     font-weight: 700;
-    color: var(--text-secondary);
-    background-color: #F0F0F0;
+    color: var(--uepb-red);
+    background-color: #FFFFFF;
     border: 1px solid var(--border-medium);
     padding: 1px 6px;
     border-radius: 3px;
@@ -592,15 +591,15 @@ const MASTER_CSS = `
     font-size: 12.5px;
     font-weight: 600;
     color: #FFFFFF;
-    background-color: var(--uepb-black);
-    border: 1px solid var(--uepb-black);
+    background-color: var(--uepb-red);
+    border: 1px solid var(--uepb-red);
     padding: 6px 14px;
     border-radius: 4px;
     text-decoration: none;
     white-space: nowrap;
   }
 
-  .btn-access-matrix:hover { background-color: var(--uepb-red); border-color: var(--uepb-red); }
+  .btn-access-matrix:hover { background-color: var(--uepb-red-hover); border-color: var(--uepb-red-hover); }
 
   .team-header-panel {
     background-color: var(--bg-surface);
@@ -636,9 +635,9 @@ const MASTER_CSS = `
   }
 
   .btn-back-link:hover {
-    background-color: var(--uepb-black);
+    background-color: var(--uepb-red);
     color: #FFFFFF;
-    border-color: var(--uepb-black);
+    border-color: var(--uepb-red);
   }
 
   .team-project-title {
@@ -723,7 +722,7 @@ const MASTER_CSS = `
   }
 
   .matrix-axis-header {
-    background-color: var(--uepb-black);
+    background-color: var(--uepb-red);
     color: #FFFFFF;
     font-size: 11.5px;
     font-weight: 700;
@@ -851,7 +850,7 @@ const MASTER_CSS = `
     cursor: pointer;
     text-decoration: none;
   }
-  .btn-action-neutral:hover { color: var(--uepb-black); border-color: var(--uepb-black); background-color: #F7F7F7; }
+  .btn-action-neutral:hover { color: var(--uepb-red); border-color: var(--uepb-red); background-color: #FFFFFF; }
 
   .table-responsive-box { width: 100%; overflow-x: auto; border: 1px solid var(--border-medium); border-radius: 4px; }
   table.data-grid-table { width: 100%; border-collapse: collapse; font-size: 13px; background-color: var(--bg-surface); }
@@ -955,7 +954,7 @@ const MASTER_CSS = `
   .btn-row-publish:hover { background-color: var(--uepb-red-hover); }
 
   .btn-row-github {
-    background-color: #F7F7F7;
+    background-color: #FFFFFF;
     color: var(--uepb-black);
     border: 1px solid var(--border-medium);
     font-size: 11px;
@@ -966,7 +965,7 @@ const MASTER_CSS = `
     text-align: center;
     display: inline-block;
   }
-  .btn-row-github:hover { border-color: var(--uepb-black); background-color: #F0F0F0; }
+  .btn-row-github:hover { border-color: var(--uepb-red); color: var(--uepb-red); background-color: #FFFFFF; }
 
   .btn-row-action-delete {
     background-color: var(--risk-high-bg);
