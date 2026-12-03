@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T13:33:07.633Z",
-  "total": 10,
+  "updatedAt": "2026-12-03T13:40:27.689Z",
+  "total": 11,
   "issues": [
+    {
+      "number": 12,
+      "title": "[P6] Abandono de cadastro por onboarding extenso",
+      "body": "### Equipe / Projeto\n\nP6 - Monitoramento de Vagas (Super Poderosas)\n\n### Risco (O que pode dar errado)\n\nOnboarding longo demais e usuários abandonarem o cadastro\n\n### Causa e consequência\n\nO cadastro tem 4 etapas, e quem não termina fica sem perfil e sem vagas compatíveis (RNF01). Isso reduz o uso do sistema e atrapalha as validações\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nProbabilidade baixa por exigir poucos campos e permitir concluir depois, facilmente ajustável\n\n### Ação preventiva / Resposta ao risco\n\nManter só cargo e cidade como obrigatórios e o botão “Concluir depois”, como validado com o participante 3 na etapa de prototipagem. Mostrar o progresso das etapas e testar o fluxo com 2 ou 3 pessoas\n\n### Responsável pelo acompanhamento\n\nPedro Ferreira (Frontend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/12",
+      "created_at": "2026-12-03T13:40:09Z",
+      "updated_at": "2026-12-03T13:40:09Z",
+      "user": {
+        "login": "AqueleGabrielLa"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 11,
       "title": "[P6] Alteração tardia no banco de dados",
