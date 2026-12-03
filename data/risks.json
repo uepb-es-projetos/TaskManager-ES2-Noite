@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T16:47:49.426Z",
-  "total": 26,
+  "updatedAt": "2026-12-03T16:50:48.907Z",
+  "total": 27,
   "issues": [
+    {
+      "number": 31,
+      "title": "[P2] Compatibilidade entre vagas e trabalhadores mais complexa do que o previsto",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nCompatibilidade entre vagas e trabalhadores mais complexa do que o previsto\n\n### Causa e consequência\n\nSe a recomendação depender de distância real e cruzamento de agenda, o cálculo pode ficar lento ou impreciso, gerando recomendações ruins e enfraquecendo o diferencial do produto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nRegras de habilidade, horário e localização podem crescer em complexidade, mas há alternativas simples (probabilidade média); a recomendação é o diferencial do produto (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nComeçar com regra simples (habilidade + dia/horário + bairro/cidade) e evoluir para distância real somente se sobrar tempo.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/31",
+      "created_at": "2026-12-03T16:50:28Z",
+      "updated_at": "2026-12-03T16:50:28Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 30,
       "title": "[P2] Integração de pagamento e assinaturas não ser concluída",
