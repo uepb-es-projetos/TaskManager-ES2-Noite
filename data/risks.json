@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T13:45:10.627Z",
-  "total": 12,
+  "updatedAt": "2026-12-03T14:54:41.063Z",
+  "total": 13,
   "issues": [
+    {
+      "number": 14,
+      "title": "Projeto: UEPB Connect [P4]",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nAtraso no cronograma do projeto \nDescrição: Existe o risco de o projeto não ser concluído dentro do prazo estabelecido.\n\n### Causa e consequência\n\nCausas: Estimativas inadequadas de tempo, complexidade das funcionalidades, acúmulo de atividades acadêmicas e dificuldades na organização das tarefas. \nConsequências: Atraso nas entregas, necessidade de reduzir o escopo e possibilidade de não concluir todas as etapas planejadas.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ um risco comum em projetos acadêmicos, em que a equipe divide o tempo com outras disciplinas, e a complexidade do sistema (autenticação, banco de dados, perfis, vagas) dificulta estimativas precisas. A probabilidade é alta porque as causas já fazem parte da rotina dos alunos. O impacto é alto porque o atraso afeta todas as entregas e pode forçar a redução do escopo.\n\n### Ação preventiva / Resposta ao risco\n\nElaborar um cronograma realista, estabelecer prazos intermediários, acompanhar o andamento das atividades e priorizar as funcionalidades essenciais.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/14",
+      "created_at": "2026-12-03T14:54:18Z",
+      "updated_at": "2026-12-03T14:54:18Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 13,
       "title": "[P6] Atraso na integração do gateway de pagamento",
