@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:42:35.494Z",
-  "total": 20,
+  "updatedAt": "2026-12-03T15:45:10.247Z",
+  "total": 21,
   "issues": [
+    {
+      "number": 25,
+      "title": "R9 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nTestes insuficientes para validar o sistema \nDescrição: Existe o risco de os testes planejados não contemplarem adequadamente todas as funcionalidades e situações de utilização do sistema.\n\n### Causa e consequência\n\nCausas: Falta de planejamento das atividades de teste, tempo limitado, ausência de critérios de aceitação e priorização excessiva da implementação em detrimento da validação. \nConsequências: Identificação tardia de erros, funcionamento inadequado de funcionalidades e comprometimento da qualidade do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm projetos com prazo curto, os testes costumam ser os primeiros a perder tempo para a implementação, o que justifica a probabilidade média. O impacto é alto porque erros descobertos tardiamente comprometem a qualidade e a confiabilidade do sistema, principalmente em funções críticas como login e acesso a dados.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Planejar os testes desde o início do projeto, definir critérios de aceitação para as funcionalidades e prever testes funcionais, de integração e de segurança.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/25",
+      "created_at": "2026-12-03T15:44:52Z",
+      "updated_at": "2026-12-03T15:44:52Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 24,
       "title": "R8 - Projeto: UEPB Connect",
