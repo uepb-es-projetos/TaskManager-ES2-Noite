@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T16:50:48.907Z",
-  "total": 27,
+  "updatedAt": "2026-12-03T16:54:37.004Z",
+  "total": 28,
   "issues": [
+    {
+      "number": 32,
+      "title": "[P2] Desalinhamento entre frontend e backend.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nDesalinhamento entre frontend e backend.\n\n### Causa e consequência\n\nSe a API não tiver contrato definido antes da implementação, as telas não vão casar com os dados retornados e o retrabalho aparece perto do prazo final.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO frontend foi desenhado a partir do protótipo, sem as regras do backend, e a equipe trabalha em partes separadas (probabilidade alta); o problema causa retrabalho e atraso parcial, mas é contornável (impacto moderado).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir endpoints e formatos de dados antes de codar (Postman/Swagger) e integrar um fluxo completo por semana.\n\n### Responsável pelo acompanhamento\n\nThiago Lustosa Lira (Frontend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/32",
+      "created_at": "2026-12-03T16:54:18Z",
+      "updated_at": "2026-12-03T16:54:18Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 31,
       "title": "[P2] Compatibilidade entre vagas e trabalhadores mais complexa do que o previsto",
