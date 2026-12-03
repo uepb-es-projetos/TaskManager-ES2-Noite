@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:54:19.210Z",
-  "total": 24,
+  "updatedAt": "2026-12-03T16:44:29.067Z",
+  "total": 25,
   "issues": [
+    {
+      "number": 29,
+      "title": "[P2] Escopo maior que o prazo disponível, deixando o sistema incompleto.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nEscopo maior que o prazo disponível, deixando o sistema incompleto.\n\n### Causa e consequência\n\nO backlog já reúne cadastro, vagas, candidatura e também assinaturas (RF07 a RF09); com o tempo limitado do semestre, faltará tempo no fim e o sistema pode ser entregue com funcionalidades pela metade.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO escopo atual é grande para o prazo e as assinaturas entraram depois do protótipo (probabilidade alta); se o MVP não ficar pronto, o fluxo principal é comprometido (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nFechar o MVP nos fluxos BL01 a BL06, deixando assinaturas e pagamento por último ou apenas simulados; revisar e repriorizar o backlog toda semana.\n\n### Responsável pelo acompanhamento\n\nJosé Antônio Ramos da Nóbrega (PO / Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/29",
+      "created_at": "2026-12-03T16:44:11Z",
+      "updated_at": "2026-12-03T16:44:11Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 28,
       "title": "R12 - Projeto: UEPB Connect",
