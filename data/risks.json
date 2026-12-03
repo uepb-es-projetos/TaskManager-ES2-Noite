@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:38:37.324Z",
-  "total": 20,
+  "updatedAt": "2026-12-03T15:40:04.592Z",
+  "total": 21,
   "issues": [
+    {
+      "number": 24,
+      "title": "R8 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nModelagem inadequada do banco de dados \nDescrição: Existe o risco de a estrutura do banco de dados não representar corretamente as informações e os relacionamentos necessários ao funcionamento do sistema.\n\n### Causa e consequência\n\nCausas: Levantamento incompleto das entidades, ausência de análise dos relacionamentos e falta de planejamento sobre como as informações dos alunos, coordenadores e vagas serão armazenadas. \nConsequências: Dificuldades na implementação das funcionalidades, inconsistências nos registros, necessidade de alterações estruturais e retrabalho.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO banco precisa representar corretamente alunos, coordenadores, vagas e seus relacionamentos, e erros de modelagem são comuns quando as entidades não são totalmente mapeadas. A probabilidade é média porque a modelagem pode ser revisada ainda no planejamento. O impacto é alto porque corrigir a estrutura depois de iniciada a implementação afeta muitas funcionalidades e dados.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Realizar uma análise detalhada das informações que serão armazenadas, elaborar e revisar o modelo do banco de dados e verificar sua compatibilidade com os requisitos do sistema.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/24",
+      "created_at": "2026-12-03T15:39:47Z",
+      "updated_at": "2026-12-03T15:39:47Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 23,
       "title": "R8 - Projeto: UEPB Connect",
