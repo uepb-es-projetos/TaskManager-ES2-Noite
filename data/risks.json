@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T13:26:57.455Z",
-  "total": 9,
+  "updatedAt": "2026-12-03T13:33:07.633Z",
+  "total": 10,
   "issues": [
+    {
+      "number": 11,
+      "title": "[P6] Alteração tardia no banco de dados",
+      "body": "### Equipe / Projeto\n\nP6 - Monitoramento de Vagas (Super Poderosas)\n\n### Risco (O que pode dar errado)\n\nModelo de banco de dados mudar tarde e causar retrabalho\n\n### Causa e consequência\n\nRequisitos novos (assinatura, canais de notificação, preferências) alteram as tabelas depois que o código já depende delas. Isso gera migrações, bugs e atraso nas funcionalidades que já estavam prontas\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nProbabilidade baixa pois o núcleo do modelo será definido no inicio e o impacto de retrabalhos e bugs pode ser reduzido com isso\n\n### Ação preventiva / Resposta ao risco\n\nFechar o modelo das tabelas do MVP (usuário, perfil, vaga, fonte, notificação) logo no início. Deixar as tabelas de assinatura para depois e usar migrações versionadas.\n\n### Responsável pelo acompanhamento\n\nArtur Santos (Modelagem/QA)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/11",
+      "created_at": "2026-12-03T13:32:51Z",
+      "updated_at": "2026-12-03T13:32:51Z",
+      "user": {
+        "login": "AqueleGabrielLa"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 10,
       "title": "[P6] Inconsistência na compatibilidade por falta de padrão nos dados",
