@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T13:19:55.283Z",
-  "total": 8,
+  "updatedAt": "2026-12-03T13:26:57.455Z",
+  "total": 9,
   "issues": [
+    {
+      "number": 10,
+      "title": "[P6] Inconsistência na compatibilidade por falta de padrão nos dados",
+      "body": "### Equipe / Projeto\n\nP6 - Monitoramento de Vagas (Super Poderosas)\n\n### Risco (O que pode dar errado)\n\nCompatibilidade de vagas inconsistente por dados sem padrão entre as fontes\n\n### Causa e consequência\n\nCada fonte descreve cargo, local e modalidade de um jeito. O filtro por perfil e localização (RF07 e RF09) retorna vagas erradas ou deixa de mostrar vagas boas\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nHá uma variação natural dos formatos entre fontes e há o risco de quebra do sistema, porém pode ser reduzido com a padronização inicial dos dados\n\n### Ação preventiva / Resposta ao risco\n\nDefinir cedo o modelo padrão da vaga (título, empresa, local, modalidade, data, link). Começar com compatibilidade simples por palavra-chave, cidade e modalidade. Ajustar depois com vagas reais\n\n### Responsável pelo acompanhamento\n\nArtur Santos (QA), com apoio de Cleberson (Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/10",
+      "created_at": "2026-12-03T13:26:38Z",
+      "updated_at": "2026-12-03T13:26:38Z",
+      "user": {
+        "login": "AqueleGabrielLa"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 9,
       "title": "[P6] Falha na proteção de dados pessoais (LGPD)",
