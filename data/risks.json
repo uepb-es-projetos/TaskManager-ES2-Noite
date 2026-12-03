@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:09:27.445Z",
-  "total": 15,
+  "updatedAt": "2026-12-03T15:11:12.461Z",
+  "total": 16,
   "issues": [
+    {
+      "number": 17,
+      "title": "R4 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nDificuldades na comunicação e integração da equipe \nDescrição: Existe o risco de ocorrerem falhas na comunicação entre os integrantes, prejudicando a organização e a continuidade das atividades.\n\n### Causa e consequência\n\nCausas: Falta de alinhamento sobre as responsabilidades, ausência de reuniões periódicas e diferentes interpretações das decisões tomadas. \nConsequências: Atividades realizadas de maneira incompatível, atrasos, retrabalho e dificuldades na integração das entregas individuais.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nFalhas de comunicação são frequentes em trabalhos em grupo, mas podem ser controladas com reuniões e registros simples, o que justifica a probabilidade média. O impacto é médio porque causa retrabalho e atrasos pontuais, sem inviabilizar o projeto sozinho.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Definir claramente as responsabilidades, estabelecer canais de comunicação, realizar reuniões periódicas e registrar as decisões tomadas pela equipe.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/17",
+      "created_at": "2026-12-03T15:10:44Z",
+      "updated_at": "2026-12-03T15:10:44Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 16,
       "title": "R3 - Projeto: UEPB Connect",
