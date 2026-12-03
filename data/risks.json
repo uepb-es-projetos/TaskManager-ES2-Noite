@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T14:54:41.063Z",
-  "total": 13,
+  "updatedAt": "2026-12-03T15:05:10.986Z",
+  "total": 14,
   "issues": [
+    {
+      "number": 15,
+      "title": "R2 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nFalta de clareza nos requisitos do sistema \nDescrição: Existe o risco de os requisitos funcionais e não funcionais não estarem suficientemente detalhados ou apresentarem interpretações diferentes entre os integrantes.\n\n### Causa e consequência\n\nCausas: Levantamento incompleto das necessidades dos usuários, ausência de detalhamento dos processos e falhas na comunicação durante o planejamento. \nConsequências: Desenvolvimento de funcionalidades diferentes das necessidades identificadas, retrabalho e inconsistências na documentação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema atende públicos diferentes (alunos e coordenadores), então há margem para interpretações distintas dentro da equipe. A probabilidade é média porque já existem documentação e protótipo, o que reduz a ambiguidade. O impacto é alto porque requisitos mal entendidos geram retrabalho em todas as etapas seguintes.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Documentar detalhadamente os requisitos, revisar as funcionalidades em equipe e validar as definições com base nas necessidades dos alunos e coordenadores.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/15",
+      "created_at": "2026-12-03T15:04:53Z",
+      "updated_at": "2026-12-03T15:04:53Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 14,
       "title": "Projeto: UEPB Connect [P4]",
