@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:45:10.247Z",
-  "total": 21,
+  "updatedAt": "2026-12-03T15:46:40.819Z",
+  "total": 22,
   "issues": [
+    {
+      "number": 26,
+      "title": "R10 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nDependência excessiva de funcionalidades não essenciais \nDescrição: Existe o risco de a equipe dedicar tempo excessivo a funcionalidades complementares, deixando em segundo plano os recursos fundamentais para o funcionamento do sistema.\n\n### Causa e consequência\n\nCausas: Falta de definição de prioridades, tentativa de implementar todas as funcionalidades inicialmente idealizadas e mudanças frequentes no escopo. \nConsequências: Comprometimento das funcionalidades principais, desperdício de tempo e dificuldade para entregar uma versão funcional do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ comum que a equipe queira implementar todas as ideias iniciais, e a falta de prioridades torna isso muito provável. O impacto é alto porque o tempo gasto em recursos secundários deixa as funcionalidades principais incompletas e dificulta a entrega de uma versão funcional (MVP).\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Estabelecer prioridades com base no valor das funcionalidades para os usuários, definir uma versão mínima viável (MVP) e deixar recursos complementares para futuras evoluções.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/26",
+      "created_at": "2026-12-03T15:46:19Z",
+      "updated_at": "2026-12-03T15:46:19Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 25,
       "title": "R9 - Projeto: UEPB Connect",
