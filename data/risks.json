@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T16:56:57.266Z",
-  "total": 29,
+  "updatedAt": "2026-12-03T17:00:59.139Z",
+  "total": 30,
   "issues": [
+    {
+      "number": 34,
+      "title": "[P2] Pouco domínio das tecnologias escolhidas.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nPouco domínio das tecnologias escolhidas.\n\n### Causa e consequência\n\nSe a equipe estiver aprendendo framework, banco de dados e autenticação durante o projeto, o código pode sair lento e com erros, atrasando as primeiras entregas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nParte da equipe já conhece algumas ferramentas, mas há pontos novos (probabilidade média); o efeito é atraso e refatoração, sem inviabilizar o projeto (impacto moderado).\n\n### Ação preventiva / Resposta ao risco\n\nFazer um protótipo técnico (spike) cedo, usar bibliotecas conhecidas e documentação oficial e pedir apoio à professora assim que surgirem dúvidas.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/34",
+      "created_at": "2026-12-03T17:00:36Z",
+      "updated_at": "2026-12-03T17:00:36Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 33,
       "title": "[P2] Indisponibilidade ou sobrecarga dos integrantes da equipe.",
