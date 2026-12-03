@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T17:12:20.328Z",
-  "total": 33,
+  "updatedAt": "2026-12-03T17:16:12.755Z",
+  "total": 34,
   "issues": [
+    {
+      "number": 38,
+      "title": "[P2] Falha de hospedagem e deploy na apresentação.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nFalha de hospedagem e deploy na apresentação.\n\n### Causa e consequência\n\nSe o deploy só for testado no fim, planos gratuitos, configuração de banco e diferenças de ambiente entre as máquinas podem deixar o sistema fora do ar na demonstração.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nPlanos gratuitos e ambientes diferentes costumam gerar problemas inesperados (probabilidade média); sem o sistema no ar, a demonstração fica comprometida (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nFazer um deploy de teste cedo e repeti-lo a cada entrega, manter um ambiente local pronto como alternativa e preparar dados de demonstração.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/38",
+      "created_at": "2026-12-03T17:15:54Z",
+      "updated_at": "2026-12-03T17:15:54Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 37,
       "title": "[P2] Conflitos e perda de código no versionamento.",
