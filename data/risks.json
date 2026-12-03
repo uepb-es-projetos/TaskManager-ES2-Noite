@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T13:13:10.527Z",
-  "total": 7,
+  "updatedAt": "2026-12-03T13:19:55.283Z",
+  "total": 8,
   "issues": [
+    {
+      "number": 9,
+      "title": "[P6] Falha na proteção de dados pessoais (LGPD)",
+      "body": "### Equipe / Projeto\n\nP6 - Monitoramento de Vagas (Super Poderosas)\n\n### Risco (O que pode dar errado)\n\nFalha na proteção de dados pessoais (senha, localização) e na conformidade com a LGPD\n\n### Causa e consequência\n\n Falhas de autenticação, falta de HTTPS ou ausência de consentimento expõem dados do usuário (RNF05 a RNF08). Isso gera risco legal e perda de confiança\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nUso de bibliotecas consolidadas de criptografia e provedores de autenticação mitigam falhas básicas, enquanto o impacto é muito alto devido a perda de confiança de usuários e problemas legais.\n\n### Ação preventiva / Resposta ao risco\n\nUsar hash de senha (bcrypt ou similar) e bibliotecas de autenticação prontas. Exigir HTTPS e incluir termo de consentimento no cadastro. Coletar só os dados necessários. Revisar as rotas para garantir que cada usuário só acesse os próprios dados.\n\n### Responsável pelo acompanhamento\n\nGabriel Arcanjo (Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/9",
+      "created_at": "2026-12-03T13:19:35Z",
+      "updated_at": "2026-12-03T13:19:35Z",
+      "user": {
+        "login": "AqueleGabrielLa"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 8,
       "title": "[P6] Instabilidade no envio de notificações",
