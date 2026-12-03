@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:05:44.239Z",
-  "total": 14,
+  "updatedAt": "2026-12-03T15:09:27.445Z",
+  "total": 15,
   "issues": [
+    {
+      "number": 16,
+      "title": "R3 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nDimensionamento inadequado do escopo \nDescrição: Existe o risco de o projeto apresentar uma quantidade de funcionalidades superior à capacidade de desenvolvimento da equipe dentro do prazo disponível.\n\n### Causa e consequência\n\nCausas: Inclusão de funcionalidades secundárias, ausência de priorização e dificuldade para estimar a complexidade das atividades. Consequências: Sobrecarga da equipe, atraso no cronograma e possibilidade de entregar um sistema incompleto ou com funcionalidades essenciais prejudicadas.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO projeto reúne muitas funcionalidades (perfil acadêmico, compatibilidade com vagas, estágio, extensão, emprego), e equipes iniciantes tendem a subestimar a complexidade. Por isso a probabilidade é alta. O impacto também é alto, pois um escopo maior que a capacidade da equipe sobrecarrega os integrantes e compromete as funcionalidades essenciais.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Definir as funcionalidades prioritárias, separar requisitos essenciais de melhorias futuras e estabelecer um escopo compatível com o tempo e os recursos disponíveis.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/16",
+      "created_at": "2026-12-03T15:09:03Z",
+      "updated_at": "2026-12-03T15:09:03Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 15,
       "title": "R2 - Projeto: UEPB Connect",
