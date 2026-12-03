@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T15:46:40.819Z",
-  "total": 22,
+  "updatedAt": "2026-12-03T15:48:06.261Z",
+  "total": 23,
   "issues": [
+    {
+      "number": 27,
+      "title": "R11 - Projeto: UEPB Connect",
+      "body": "### Equipe / Projeto\n\nP4 - UEPB Connect\n\n### Risco (O que pode dar errado)\n\nMudanças nos requisitos durante o desenvolvimento \nDescrição: Existe o risco de ocorrerem alterações nas funcionalidades e nos requisitos após o início de uma futura implementação.\n\n### Causa e consequência\n\nCausas: Identificação de novas necessidades dos usuários, mudanças nas prioridades e descoberta de limitações nas soluções inicialmente planejadas. \nConsequências: Retrabalho, alterações na documentação e na arquitetura, aumento dos custos de desenvolvimento e atrasos no cronograma.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO projeto depende de ferramentas, ambientes de desenvolvimento e hospedagem, que podem falhar ou ter limitações, principalmente quando são gratuitos ou externos. A probabilidade é média porque existem alternativas. O impacto é médio porque a interrupção costuma ser temporária e contornável, embora gere atrasos.\n\n### Ação preventiva / Resposta ao risco\n\nMedidas preventivas/mitigadoras: Estabelecer um processo de controle de mudanças, avaliar os impactos de cada alteração e atualizar a documentação e o cronograma sempre que necessário.\n\n### Responsável pelo acompanhamento\n\nPO",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/27",
+      "created_at": "2026-12-03T15:47:48Z",
+      "updated_at": "2026-12-03T15:47:48Z",
+      "user": {
+        "login": "laryssa-souza"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 26,
       "title": "R10 - Projeto: UEPB Connect",
