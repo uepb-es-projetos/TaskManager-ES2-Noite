@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T17:22:24.256Z",
-  "total": 35,
+  "updatedAt": "2026-12-03T23:55:15.992Z",
+  "total": 36,
   "issues": [
+    {
+      "number": 40,
+      "title": "[P3]",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nNão dar tempo de implementar todas as funcionalidades da versão 1.1.\n\n### Causa e consequência\n\nSão 16 requisitos para pouco tempo, e a equipe divide as horas com outras disciplinas. A entrega pode ficar com várias telas pela metade e nenhuma funcionalidade completa.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nProbabilidade de 70% porque o escopo é grande (16 requisitos) e o prazo é curto, com a equipe dividindo o tempo com outras disciplinas. Impacto Alto porque, se acontecer, compromete a entrega das funcionalidades principais.\n\n### Ação preventiva / Resposta ao risco\n\nEntregar primeiro o essencial (painéis do candidato e da empresa e o chat simples) e deixar os itens de prioridade baixa para depois. Revisar o backlog toda semana na reunião de domingo.\n\n### Responsável pelo acompanhamento\n\nVitor (PO/FullSatck)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/40",
+      "created_at": "2026-12-03T23:54:14Z",
+      "updated_at": "2026-12-03T23:54:50Z",
+      "user": {
+        "login": "vitor-emanueldev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 39,
       "title": "[P2] Poucos dados para demonstrar a plataforma.",
