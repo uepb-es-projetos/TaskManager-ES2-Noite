@@ -1,15 +1,15 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T17:06:24.702Z",
+  "updatedAt": "2026-12-03T17:07:10.059Z",
   "total": 31,
   "issues": [
     {
       "number": 35,
       "title": "[P2] Falhas de segurança e de proteção de dados pessoais (LGPD).",
-      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nr errado) Falhas de segurança e de proteção de dados pessoais (LGPD).\n\n### Causa e consequência\n\nSe senhas forem mal armazenadas ou o controle de acesso por perfil falhar, dados de candidatos e contratantes podem vazar.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nHá práticas conhecidas e bibliotecas prontas para evitar o problema (probabilidade baixa); um vazamento de dados é grave para o sistema e para os usuários (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nArmazenar senhas com hash (bcrypt), usar autenticação por token, controlar acesso por perfil, exibir só os dados necessários e revisar o código com checklist de segurança.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nFalhas de segurança e de proteção de dados pessoais (LGPD).\n\n### Causa e consequência\n\nSe senhas forem mal armazenadas ou o controle de acesso por perfil falhar, dados de candidatos e contratantes podem vazar.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nHá práticas conhecidas e bibliotecas prontas para evitar o problema (probabilidade baixa); um vazamento de dados é grave para o sistema e para os usuários (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nArmazenar senhas com hash (bcrypt), usar autenticação por token, controlar acesso por perfil, exibir só os dados necessários e revisar o código com checklist de segurança.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/35",
       "created_at": "2026-12-03T17:06:05Z",
-      "updated_at": "2026-12-03T17:06:05Z",
+      "updated_at": "2026-12-03T17:06:53Z",
       "user": {
         "login": "joseAntonioNobregaDev"
       },
