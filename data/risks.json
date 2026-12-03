@@ -1,15 +1,15 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T23:58:22.484Z",
+  "updatedAt": "2026-12-03T23:59:37.687Z",
   "total": 37,
   "issues": [
     {
       "number": 41,
       "title": "[P3]",
-      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nAlterar ou perder dados do sistema que já está publicado.\n\n### Causa e consequência\n\nO ambiente de desenvolvimento usa o mesmo banco de dados do site no ar. Uma migration ou um teste errado pode apagar vagas e currículos reais ou derrubar o site.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nProbabilidade de 30% porque a equipe já sabe do problema e toma cuidado com as migrations. Impacto Muito Alto porque perder os dados ou derrubar o site publicado compromete o sistema todo.\n\n### Ação preventiva / Resposta ao risco\n\nCriar um banco separado para testes, fazer backup antes de cada mudança no banco e nunca rodar comandos que apagam dados.\n\n### Responsável pelo acompanhamento\n\nDelyan (FrontEnd)",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nAlterar ou perder dados do sistema que já está publicado.\n\n### Causa e consequência\n\nO ambiente de desenvolvimento usa o mesmo banco de dados do site no ar. Uma migration ou um teste errado pode apagar vagas e currículos reais ou derrubar o site.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nProbabilidade de 30% porque a equipe já sabe do problema e toma cuidado com as migrations. Impacto Muito Alto porque perder os dados ou derrubar o site publicado compromete o sistema todo.\n\n### Ação preventiva / Resposta ao risco\n\nCriar um banco separado para testes, fazer backup antes de cada mudança no banco e nunca rodar comandos que apagam dados.\n\n### Responsável pelo acompanhamento\n\nDelyan (BackEnd)",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/41",
       "created_at": "2026-12-03T23:58:07Z",
-      "updated_at": "2026-12-03T23:58:07Z",
+      "updated_at": "2026-12-03T23:59:23Z",
       "user": {
         "login": "vitor-emanueldev"
       },
