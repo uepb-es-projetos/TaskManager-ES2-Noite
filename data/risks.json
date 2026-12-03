@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T17:16:12.755Z",
-  "total": 34,
+  "updatedAt": "2026-12-03T17:18:03.926Z",
+  "total": 35,
   "issues": [
+    {
+      "number": 39,
+      "title": "[P2] Poucos dados para demonstrar a plataforma.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nPoucos dados para demonstrar a plataforma.\n\n### Causa e consequência\n\nPor ser uma plataforma de dois lados, sem vagas e trabalhadores cadastrados a recomendação e a seleção de candidatos não aparecem na apresentação.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nÉ fácil de prevenir com dados de exemplo (probabilidade baixa); o efeito é limitado à demonstração e se resolve em poucas horas (impacto baixo).\n\n### Ação preventiva / Resposta ao risco\n\nCriar um script de dados de exemplo (seed) com vagas, trabalhadores e candidaturas e executá-lo antes de cada apresentação\n\n### Responsável pelo acompanhamento\n\nThiago Lustosa Lira (Frontend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/39",
+      "created_at": "2026-12-03T17:17:48Z",
+      "updated_at": "2026-12-03T17:17:48Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 38,
       "title": "[P2] Falha de hospedagem e deploy na apresentação.",
