@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-01T17:19:18.270Z",
-  "total": 5,
+  "updatedAt": "2026-12-03T12:59:31.905Z",
+  "total": 6,
   "issues": [
+    {
+      "number": 7,
+      "title": "R1",
+      "body": "### Equipe / Projeto\n\nP6 - Monitoramento de Vagas (Super Poderosas)\n\n### Risco (O que pode dar errado)\n\nScrapers quebrarem ou serem bloqueados pelas fontes de vagas\n\n### Causa e consequência\n\nSites mudam de layout, usam proteção anti-bot ou proíbem coleta nos termos de uso (RNF11). O sistema fica sem vagas novas e perde o valor central (RF06 e RF08)\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nAo quebrar a forma de coleta de vagas, a funcionalidade principal do sistema está em risco\n\n### Ação preventiva / Resposta ao risco\n\nComeçar com 2 ou 3 fontes estáveis, preferindo as que têm API ou feed público. Isolar cada scraper em um módulo, para que a falha de um não derrube os outros (RNF09). Manter vagas de exemplo como plano B para a demonstração.\n\n### Responsável pelo acompanhamento\n\nGabriel Arcanjo (Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/7",
+      "created_at": "2026-12-03T12:59:13Z",
+      "updated_at": "2026-12-03T12:59:13Z",
+      "user": {
+        "login": "AqueleGabrielLa"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 6,
       "title": "[P5] Vazamento de dados pessoais dos candidatos (LGPD)",
