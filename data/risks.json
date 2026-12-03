@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T16:44:29.067Z",
-  "total": 25,
+  "updatedAt": "2026-12-03T16:47:49.426Z",
+  "total": 26,
   "issues": [
+    {
+      "number": 30,
+      "title": "[P2] Integração de pagamento e assinaturas não ser concluída",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nIntegração de pagamento e assinaturas não ser concluída.\n\n### Causa e consequência\n\nO provedor de pagamento exige configuração, regras de cobrança e cuidados de segurança podem atrasar e consumir o tempo que seria do MVP.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\na Depende de serviço externo, que a equipe ainda não domina (probabilidade alta); a falha afeta apenas as assinaturas e não o fluxo principal de vagas e candidaturas (impacto moderado).\n\n### Ação preventiva / Resposta ao risco\n\nUsar o ambiente de testes (sandbox) do provedor ou simular a contratação do plano; só iniciar a integração depois que o MVP estiver estável.\n\n### Responsável pelo acompanhamento\n\nJosé Vitor Lopes (Backend)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/30",
+      "created_at": "2026-12-03T16:47:32Z",
+      "updated_at": "2026-12-03T16:47:32Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 29,
       "title": "[P2] Escopo maior que o prazo disponível, deixando o sistema incompleto.",
