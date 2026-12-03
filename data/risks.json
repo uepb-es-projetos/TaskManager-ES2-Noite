@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T16:54:37.004Z",
-  "total": 28,
+  "updatedAt": "2026-12-03T16:56:57.266Z",
+  "total": 29,
   "issues": [
+    {
+      "number": 33,
+      "title": "[P2] Indisponibilidade ou sobrecarga dos integrantes da equipe.",
+      "body": "### Equipe / Projeto\n\nP2 - GetFreela (Equipe Getfreela)\n\n### Risco (O que pode dar errado)\n\nIndisponibilidade ou sobrecarga dos integrantes da equipe.\n\n### Causa e consequência\n\nO fim do semestre concentra provas e trabalhos de outras disciplinas; com apenas 4 integrantes, as tarefas se acumulam e as entregas atrasam.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nÉ uma situação recorrente em final de período e fora do controle da equipe (probabilidade alta); com poucos integrantes, a ausência de um deles compromete entregas críticas (impacto alto).\n\n### Ação preventiva / Resposta ao risco\n\nDividir o trabalho em tarefas pequenas com prazos curtos, fazer reunião semanal rápida e ter um segundo responsável nos módulos críticos.\n\n### Responsável pelo acompanhamento\n\nJosé Antônio Ramos da Nóbrega (PO / Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/33",
+      "created_at": "2026-12-03T16:56:38Z",
+      "updated_at": "2026-12-03T16:56:38Z",
+      "user": {
+        "login": "joseAntonioNobregaDev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 32,
       "title": "[P2] Desalinhamento entre frontend e backend.",
