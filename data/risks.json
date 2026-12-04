@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-03T23:59:37.687Z",
-  "total": 37,
+  "updatedAt": "2026-12-04T00:02:04.044Z",
+  "total": 38,
   "issues": [
+    {
+      "number": 42,
+      "title": "[P3]",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nDificuldade técnica para fazer o chat funcionar em tempo real.\n\n### Causa e consequência\n\nA equipe nunca implementou troca de mensagens em tempo real, e o servidor gratuito tem limitações. O chat pode atrasar, ficar instável ou não ficar pronto no prazo.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nProbabilidade de 70% porque troca de mensagens em tempo real é uma tecnologia nova para a equipe e depende do servidor externo. Impacto Moderado porque atrasa a entrega do chat, mas os outros fluxos continuam funcionando.\n\n### Ação preventiva / Resposta ao risco\n\nComeçar com uma versão simples, que busca mensagens novas a cada poucos segundos, e evoluir depois. Oferecer um botão de WhatsApp como alternativa, já que 2 de 3 usuários da validação preferem o WhatsApp.\n\n### Responsável pelo acompanhamento\n\nDelyan (BackEnd)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/42",
+      "created_at": "2026-12-04T00:01:47Z",
+      "updated_at": "2026-12-04T00:01:47Z",
+      "user": {
+        "login": "vitor-emanueldev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 41,
       "title": "[P3]",
