@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-04T00:03:59.246Z",
-  "total": 39,
+  "updatedAt": "2026-12-04T00:06:05.219Z",
+  "total": 40,
   "issues": [
+    {
+      "number": 44,
+      "title": "[P3]",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nErros chegarem ao sistema publicado por falta de testes.\n\n### Causa e consequência\n\nCom o prazo curto, a equipe pode pular os testes, principalmente no celular. Os usuários encontram telas quebradas e o fluxo de candidatura pode parar.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nProbabilidade de 50% porque, com o prazo apertado, é comum diminuir o tempo de teste. Impacto Alto porque um erro no site publicado pode quebrar o fluxo principal, a candidatura.\n\n### Ação preventiva / Resposta ao risco\n\nSeguir um roteiro de teste antes de cada publicação, testar no celular e no computador e registrar cada erro encontrado.\n\n### Responsável pelo acompanhamento\n\nMurilo (QA)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/44",
+      "created_at": "2026-12-04T00:05:48Z",
+      "updated_at": "2026-12-04T00:05:48Z",
+      "user": {
+        "login": "vitor-emanueldev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 43,
       "title": "[P3]",
