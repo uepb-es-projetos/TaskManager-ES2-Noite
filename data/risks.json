@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-04T00:06:05.219Z",
-  "total": 40,
+  "updatedAt": "2026-12-04T00:08:02.228Z",
+  "total": 41,
   "issues": [
+    {
+      "number": 45,
+      "title": "[P3]",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nUm usuário conseguir ver conversas ou dados de outro.\n\n### Causa e consequência\n\nUma rota nova do chat ou dos painéis não confere quem é o dono dos dados. Isso causa vazamento de dados pessoais, problema com a LGPD e perda de confiança no sistema.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nProbabilidade de 30% porque o sistema atual já confere o dono dos dados, e o risco está só nas rotas novas. Impacto Muito Alto porque um vazamento de dados pessoais viola a LGPD e compromete a confiança no sistema todo.\n\n### Ação preventiva / Resposta ao risco\n\nConferir o dono da conversa ou da candidatura em todas as rotas novas e testar tentando abrir os dados de outra conta antes de publicar.\n\n### Responsável pelo acompanhamento\n\nMurilo (QA)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/45",
+      "created_at": "2026-12-04T00:07:47Z",
+      "updated_at": "2026-12-04T00:07:47Z",
+      "user": {
+        "login": "vitor-emanueldev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 44,
       "title": "[P3]",
