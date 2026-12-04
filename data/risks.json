@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-04T00:02:04.044Z",
-  "total": 38,
+  "updatedAt": "2026-12-04T00:03:59.246Z",
+  "total": 39,
   "issues": [
+    {
+      "number": 43,
+      "title": "[P3]",
+      "body": "### Equipe / Projeto\n\nP3 - MapVagas\n\n### Risco (O que pode dar errado)\n\nConflitos de código entre os integrantes e quebra da integração entre frontend e backend\n\n### Causa e consequência\n\nQuatro pessoas mexem no mesmo repositório, e as rotas da API mudam sem combinar. Isso gera retrabalho e o site pode quebrar depois de uma atualização.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nProbabilidade de 50% porque quatro pessoas trabalham no mesmo código ao mesmo tempo e os prazos são curtos. Impacto Moderado porque gera retrabalho e atrasa entregas parciais, mas dá para corrigir.\n\n### Ação preventiva / Resposta ao risco\n\nUsar uma branch por funcionalidade, revisar o código antes de juntar e combinar o formato de cada rota da API antes de começar a programar.\n\n### Responsável pelo acompanhamento\n\nGustavo (FrontEnd)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/43",
+      "created_at": "2026-12-04T00:03:39Z",
+      "updated_at": "2026-12-04T00:03:39Z",
+      "user": {
+        "login": "vitor-emanueldev"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 42,
       "title": "[P3]",
