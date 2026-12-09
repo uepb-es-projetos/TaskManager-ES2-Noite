@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T17:18:21.967Z",
-  "total": 47,
+  "updatedAt": "2026-12-09T17:20:02.892Z",
+  "total": 48,
   "issues": [
+    {
+      "number": 52,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nProblemas de comunicação entre suporte e usuário\n\n### Causa e consequência\n\nInsatisfação, abandono e aumento de reclamações.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nEm uma operação inicial enxuta, o volume de atendimentos é controlável  e falhas pontuais raramente afetam toda a base simultaneamente .\n\n### Ação preventiva / Resposta ao risco\n\nCanal único de suporte; FAQ/base de conhecimento; SLA de resposta; registro de tickets e respostas padrão.\n\n### Responsável pelo acompanhamento\n\nQA + Documentação",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/52",
+      "created_at": "2026-12-09T17:19:44Z",
+      "updated_at": "2026-12-09T17:19:44Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 51,
       "title": "[P7]",
