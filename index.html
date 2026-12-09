@@ -997,6 +997,17 @@ const TEAMS = {
     "projects": "https://github.com/orgs/puas-org/projects/1",
     "doc": "docs/ESPECIFICACAO_P6_SUPER_PODEROSAS.md",
     "issueOption": "P6 - Monitoramento de Vagas (Super Poderosas)"
+  },
+  "P7": {
+    "id": "P7",
+    "name": "Substitui-AI (Equipe E3)",
+    "description": "Plataforma que conecta professores da educação básica que precisam de substitutos em curto prazo a estudantes de licenciatura, centralizando solicitações, perfis verificados, avaliações e oportunidades de estágio obrigatório.",
+    "po": "Roseane Nunes",
+    "integrantes": "Roseane Nunes (PO / Fullstack), Marcos Antonio (UX / Frontend), Raniere Rangel (Qualidade / QA), Glauco Antonio (Requisitos / Backend), Miguel Lopes (Documentação / Fullstack)",
+    "prototipo": "https://www.figma.com/design/CNmKNmcfwlwxQ50lQP8b4c/Substitui-AI?node-id=42-28&t=08CV1vjdtzH1Z4c8-0",
+    "projects": "https://github.com/users/1Grauco1/projects/3",
+    "doc": "docs/ESPECIFICACAO_P7_SUBSTITUI_AI.md",
+    "issueOption": "P7 - Substitui-AI (Equipe E3)"
   }
 };
 const DEFAULT_EXAMPLES = {
@@ -1081,6 +1092,20 @@ const DEFAULT_EXAMPLES = {
       "nivel": "Alto",
       "resposta": "Limitar o escopo inicial a poucas fontes estáveis de vagas e notificações básicas, deixando freemium e novas fontes como prioridade secundária.",
       "responsavel": "Gabriel Arcanjo (PO) e Artur Santos (QA)",
+      "isExample": true
+    }
+  ],
+  "P7": [
+    {
+      "code": "EX1",
+      "teamKey": "P7",
+      "risco": "Fraude ou inconsistência no comprovante de vínculo acadêmico para o selo de formação verificada",
+      "causaConsequencia": "Sem conferência no painel administrativo e revalidação periódica, uma pessoa não habilitada pode atuar como substituta, comprometendo a confiança das escolas.",
+      "probabilidade": "50%",
+      "impacto": "Muito Alto",
+      "nivel": "Alto",
+      "resposta": "Exigir aprovação manual do comprovante de vínculo no painel administrativo (BL12/RF12) e disponibilizar canal de denúncia e suspensão.",
+      "responsavel": "Glauco Antonio (Backend) e Raniere Rangel (QA)",
       "isExample": true
     }
   ]

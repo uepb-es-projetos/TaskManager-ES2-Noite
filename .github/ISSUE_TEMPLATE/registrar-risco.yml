@@ -37,6 +37,7 @@ body:
         - P4 - UEPB Connect
         - P5 - Orama
         - P6 - Monitoramento de Vagas (Super Poderosas)
+        - P7 - Substitui-AI (Equipe E3)
     validations:
       required: true
 

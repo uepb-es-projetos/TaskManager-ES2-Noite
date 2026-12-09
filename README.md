@@ -14,6 +14,7 @@
 - **P4 — UEPB Connect:** [Acessar Matriz P4](https://uepb-es-projetos.github.io/TaskManager-ES2-Noite/?equipe=P4)
 - **P5 — Orama:** [Acessar Matriz P5](https://uepb-es-projetos.github.io/TaskManager-ES2-Noite/?equipe=P5)
 - **P6 — Monitoramento de Vagas (Super Poderosas):** [Acessar Matriz P6](https://uepb-es-projetos.github.io/TaskManager-ES2-Noite/?equipe=P6)
+- **P7 — Substitui-AI (Equipe E3):** [Acessar Matriz P7](https://uepb-es-projetos.github.io/TaskManager-ES2-Noite/?equipe=P7)
 
 ## Como cadastrar riscos (visível para toda a equipe e professora)
 
