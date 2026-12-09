@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T17:02:30.478Z",
-  "total": 43,
+  "updatedAt": "2026-12-09T17:07:53.257Z",
+  "total": 44,
   "issues": [
+    {
+      "number": 48,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\n\nUsuários combinarem pagamento por fora da plataforma\n\n### Causa e consequência\n\nPerda da comissão de 10% e ausência de histórico das transações.\n\n\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nos usuarios podem utilizar a plataforma para encontrar subtitutos entrar em contato mas realizar pagamento por fora da plataforma para evitar o pagamento da taxa\n\n### Ação preventiva / Resposta ao risco\n\nOferecer valor dentro do app (verificação, avaliações, chat, recibo, histórico); reduzir atrito do pagamento; comissão competitiva; termos de uso; avaliar \n\n### Responsável pelo acompanhamento\n\nPO + Backend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/48",
+      "created_at": "2026-12-09T17:07:34Z",
+      "updated_at": "2026-12-09T17:07:34Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 47,
       "title": "[P7]",
