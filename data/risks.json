@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T17:07:53.257Z",
-  "total": 44,
+  "updatedAt": "2026-12-09T17:10:09.922Z",
+  "total": 45,
   "issues": [
+    {
+      "number": 49,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nVazamento de dados pessoais (API de pagamento e cadastros)\n\n### Causa e consequência\n\nSanções da LGPD, fraudes, perda de confiança e danos à reputação.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nSomo alunos de computação com pouca / nenhuma esperiencia com segurança de dados e gatways de pagamento \n\n### Ação preventiva / Resposta ao risco\n\nGateway tokenizado sem armazenar cartão (RF10/RNF06); criptografia em trânsito e em repouso; controle de acesso e logs; DPO e política de privacidade; testes de segurança e plano de incidentes (RNF04).\n\n### Responsável pelo acompanhamento\n\nBackend + QA",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/49",
+      "created_at": "2026-12-09T17:09:50Z",
+      "updated_at": "2026-12-09T17:09:50Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 48,
       "title": "[P7]",
