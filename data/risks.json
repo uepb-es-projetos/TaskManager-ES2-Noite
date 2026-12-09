@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T17:24:16.726Z",
-  "total": 50,
+  "updatedAt": "2026-12-09T17:26:08.713Z",
+  "total": 51,
   "issues": [
+    {
+      "number": 55,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nBaixa oferta de estudantes substitutos qualificados \n\n### Causa e consequência\n\nProfessores não encontram candidatos e abandonam a plataforma; a proposta de valor não se sustenta.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nO público-alvo inicial é altamente nichado (licenciandos específicos da UEPB com disponibilidade de horário), tornando a escassez inicial esperada e fatal para o efeito de rede .\n\n### Ação preventiva / Resposta ao risco\n\nRecrutar alunos de Matemática e Física da UEPB; onboarding assistido; parceria com coordenações; incentivos iniciais; ampliar cursos/regiões conforme demanda.\n\n### Responsável pelo acompanhamento\n\nPO + Frontend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/55",
+      "created_at": "2026-12-09T17:25:52Z",
+      "updated_at": "2026-12-09T17:25:52Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 54,
       "title": "[P7]",
