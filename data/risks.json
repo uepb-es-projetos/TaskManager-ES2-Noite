@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T17:22:10.076Z",
-  "total": 49,
+  "updatedAt": "2026-12-09T17:24:16.726Z",
+  "total": 50,
   "issues": [
+    {
+      "number": 54,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nPassivo jurídico/trabalhista pela intermediação\n\n### Causa e consequência\n\nAções judiciais, indenizações e risco ao modelo de negócio.\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nComo as substituições são pontuais e sem subordinação direta à plataforma, o risco de reconhecimento de vínculo é baixo , mas uma condenação judicial poderia inviabilizar financeiramente o projeto .\n\n### Ação preventiva / Resposta ao risco\n\nTermos de uso claros sobre o papel de intermediadora; contratos entre professor e substituto; revisão jurídica; registro de transações sem caracterizar vínculo empregatício.\n\n### Responsável pelo acompanhamento\n\nPO + front-end",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/54",
+      "created_at": "2026-12-09T17:23:57Z",
+      "updated_at": "2026-12-09T17:23:57Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 53,
       "title": "[P7]",
