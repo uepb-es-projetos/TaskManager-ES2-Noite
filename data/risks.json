@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-04T00:08:02.228Z",
-  "total": 41,
+  "updatedAt": "2026-12-09T16:57:49.130Z",
+  "total": 42,
   "issues": [
+    {
+      "number": 46,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nBaixa aceitação do sistema por escolas públicas e secretarias\n\n### Causa e consequência\n\nPoucas escolas publicam vagas; a rede fica vazia e a receita não decola\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nas escolas e secretarias podem nao achar a ideia util \n\n### Ação preventiva / Resposta ao risco\n\nPiloto com escolas do entorno da UEPB Campus VII; reuniões com coordenações e secretarias; cadastro assistido; demonstrar a economia de tempo.\n\n### Responsável pelo acompanhamento\n\nPO  +  Front",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/46",
+      "created_at": "2026-12-09T16:57:33Z",
+      "updated_at": "2026-12-09T16:57:33Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 45,
       "title": "[P3]",
