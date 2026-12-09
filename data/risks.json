@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-09T16:57:49.130Z",
-  "total": 42,
+  "updatedAt": "2026-12-09T17:02:30.478Z",
+  "total": 43,
   "issues": [
+    {
+      "number": 47,
+      "title": "[P7]",
+      "body": "### Equipe / Projeto\n\nP7 - Substitui-AI (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nA cobrança de taxa desmotivar os usuários\n\n### Causa e consequência\n\nQueda de cadastros e de conversão para o Premium; migração para alternativas gratuitas\n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nas pessoas podem nao gostar de pagar um taxa de serviço\n\n### Ação preventiva / Resposta ao risco\n\nQueda de cadastros e de conversão para o Premium; migração para alternativas gratuitas\n\n### Responsável pelo acompanhamento\n\nPO + Backend",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/47",
+      "created_at": "2026-12-09T17:02:11Z",
+      "updated_at": "2026-12-09T17:02:11Z",
+      "user": {
+        "login": "RoseaneNunes"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 46,
       "title": "[P7]",
