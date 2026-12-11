@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T15:04:16.926Z",
-  "total": 58,
+  "updatedAt": "2026-12-11T15:05:28.146Z",
+  "total": 59,
   "issues": [
+    {
+      "number": 63,
+      "title": "Falhas de comunicação e alinhamento entre os integrantes da equipe.",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de falhas na comunicação ou no alinhamento entre os integrantes da equipe, gerando retrabalho, divergências na execução e atrasos nos prazos de entrega.\n\n### Causa e consequência\n\nCausa: Conflitos de horários, atividades acadêmicas simultâneas e falta de atualização sobre o andamento das tarefas.\n\nConsequência: Retrabalho, atrasos e dificuldades para integrar as partes desenvolvidas pelos integrantes.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA equipe já possui responsabilidades técnicas definidas, o que reduz a possibilidade de conflitos. Entretanto, a falta de comunicação ou de atualização sobre as atividades pode gerar incompatibilidades e atrasos.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Realizar reuniões periódicas, registrar decisões, manter as tarefas atualizadas e comunicar dificuldades à equipe assim que forem identificadas.\n\nResposta ao risco: Caso ocorram problemas de comunicação, realizar uma reunião para reorganizar as atividades, esclarecer responsabilidades e estabelecer novos prazos para as tarefas pendentes.\n\n### Responsável pelo acompanhamento\n\nJoão Gabriel dos Santos Lima (Fullstack/PO).",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/63",
+      "created_at": "2026-12-11T15:05:08Z",
+      "updated_at": "2026-12-11T15:05:08Z",
+      "user": {
+        "login": "arturitoh"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 62,
       "title": "Falhas de segurança e exposição indevida de informações dos usuários.",
