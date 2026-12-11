@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T15:03:33.340Z",
-  "total": 57,
+  "updatedAt": "2026-12-11T15:04:16.926Z",
+  "total": 58,
   "issues": [
+    {
+      "number": 62,
+      "title": "Falhas de segurança e exposição indevida de informações dos usuários.",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de falhas de segurança ou exposição indevida de dados dos usuários, comprometendo a confidencialidade, a confiabilidade da aplicação e os prazos de entrega.\n\n### Causa e consequência\n\nCausa: Implementação inadequada de autenticação, controle de permissões ou armazenamento de informações pessoais.\n\nConsequência: Exposição indevida de dados de usuários, comprometimento da privacidade e perda de confiança na plataforma.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nEmbora a equipe pretenda implementar medidas de proteção, erros de configuração ou desenvolvimento podem comprometer informações pessoais. A probabilidade foi considerada baixa, mas o impacto potencial é muito alto devido à importância da privacidade dos usuários.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Implementar autenticação e controle de acesso adequados, validar as informações recebidas e restringir a visualização dos dados conforme as permissões de cada usuário.\n\nResposta ao risco: Caso seja identificada uma vulnerabilidade, corrigir imediatamente a falha, restringir o acesso comprometido e revisar os mecanismos de autenticação e proteção dos dados.\n\n### Responsável pelo acompanhamento\n\nMarcelo Alisson (Backend).",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/62",
+      "created_at": "2026-12-11T15:04:02Z",
+      "updated_at": "2026-12-11T15:04:02Z",
+      "user": {
+        "login": "arturitoh"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 61,
       "title": "Dificuldades de usabilidade e adaptação da interface aos celulares.",
