@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T15:05:28.146Z",
+  "updatedAt": "2026-12-11T15:07:44.083Z",
   "total": 59,
   "issues": [
     {
@@ -104,10 +104,10 @@
     {
       "number": 56,
       "title": "Atraso no desenvolvimento das funcionalidades planejadas.",
-      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nAtraso no desenvolvimento das funcionalidades\n\n### Causa e consequência\n\nCausa: quantidade de funcionalidades planejadas em relação ao tempo disponível e às demais atividades acadêmicas.\n\nConsequência: não conseguir concluir as funcionalidades essenciais dentro do prazo de entrega.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe possui várias funcionalidades para desenvolver e um período limitado para implementação. Como existem outras responsabilidades acadêmicas, há uma possibilidade elevada de atrasos, que podem comprometer a entrega do aplicativo.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Priorizar as funcionalidades essenciais, como cadastro, perfil profissional, busca por bairro e solicitação de serviços. Organizar as tarefas e acompanhar regularmente o andamento do desenvolvimento.\n\nResposta ao risco: Caso ocorram atrasos, reavaliar o escopo e concentrar os esforços nas funcionalidades indispensáveis para entregar uma versão funcional do aplicativo.\n\n### Responsável pelo acompanhamento\n\nJoão Gabriel dos Santos Lima (Fullstack).",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de atraso no desenvolvimento das funcionalidades, comprometendo o cronograma do projeto, a integração das entregas e os prazos finais.\n\n### Causa e consequência\n\nCausa: quantidade de funcionalidades planejadas em relação ao tempo disponível e às demais atividades acadêmicas.\n\nConsequência: não conseguir concluir as funcionalidades essenciais dentro do prazo de entrega.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe possui várias funcionalidades para desenvolver e um período limitado para implementação. Como existem outras responsabilidades acadêmicas, há uma possibilidade elevada de atrasos, que podem comprometer a entrega do aplicativo.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Priorizar as funcionalidades essenciais, como cadastro, perfil profissional, busca por bairro e solicitação de serviços. Organizar as tarefas e acompanhar regularmente o andamento do desenvolvimento.\n\nResposta ao risco: Caso ocorram atrasos, reavaliar o escopo e concentrar os esforços nas funcionalidades indispensáveis para entregar uma versão funcional do aplicativo.\n\n### Responsável pelo acompanhamento\n\nJoão Gabriel dos Santos Lima (Fullstack).",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/56",
       "created_at": "2026-12-11T14:55:14Z",
-      "updated_at": "2026-12-11T14:55:14Z",
+      "updated_at": "2026-12-11T15:07:29Z",
       "user": {
         "login": "arturitoh"
       },
