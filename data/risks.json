@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T14:55:30.506Z",
-  "total": 52,
+  "updatedAt": "2026-12-11T14:58:03.396Z",
+  "total": 53,
   "issues": [
+    {
+      "number": 57,
+      "title": "Dificuldade de aprendizado e utilização das tecnologias de desenvolvimento.",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de curva de aprendizado lenta ou uso inadequado das tecnologias de desenvolvimento, comprometendo prazos, produtividade e qualidade da solução.\n\n### Causa e consequência\n\nCausa: Pouca experiência prática da equipe com algumas tecnologias necessárias para desenvolver a aplicação mobile e suas funcionalidades.\n\nConsequência: Demora na implementação, erros técnicos e necessidade de refazer partes do código.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe ainda está desenvolvendo experiência prática com as tecnologias que serão utilizadas. Embora seja possível aprender durante o projeto, dificuldades técnicas podem comprometer o ritmo de desenvolvimento e gerar atrasos.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Estudar e testar previamente as tecnologias escolhidas, desenvolver pequenas funcionalidades como testes iniciais e consultar a documentação oficial.\n\nResposta ao risco: Caso surjam dificuldades, buscar alternativas técnicas mais simples, dividir os problemas em etapas menores e redistribuir tarefas quando necessário.\n\n### Responsável pelo acompanhamento\n\nJoão Gabriel dos Santos Lima (Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/57",
+      "created_at": "2026-12-11T14:57:48Z",
+      "updated_at": "2026-12-11T14:57:48Z",
+      "user": {
+        "login": "arturitoh"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 56,
       "title": "Atraso no desenvolvimento das funcionalidades planejadas.",
