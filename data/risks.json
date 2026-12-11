@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T15:01:25.376Z",
-  "total": 55,
+  "updatedAt": "2026-12-11T15:02:32.177Z",
+  "total": 56,
   "issues": [
+    {
+      "number": 60,
+      "title": "Erros e falhas nas funcionalidades do aplicativo.",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de erros e falhas nas funcionalidades do aplicativo, comprometendo a experiência do usuário, a confiabilidade do sistema e os prazos de entrega.\n\n### Causa e consequência\n\nCausa: Erros de programação, validações insuficientes e problemas que podem surgir durante a integração das funcionalidades.\n\nConsequência: Cadastro, busca, consulta de perfis ou solicitação de serviços podem apresentar comportamentos incorretos, comprometendo a utilização do aplicativo.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nDurante o desenvolvimento, é possível que funcionalidades apresentem erros que não sejam identificados inicialmente. Como o aplicativo depende do funcionamento conjunto de diferentes recursos, essas falhas podem prejudicar a experiência dos usuários.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Realizar testes frequentes em cada funcionalidade implementada, registrar os erros encontrados e acompanhar suas correções antes da entrega.\n\nResposta ao risco: Quando uma falha for identificada, registrar o problema, comunicar o integrante responsável pela funcionalidade, acompanhar a correção e executar novos testes.\n\n### Responsável pelo acompanhamento\n\nGabriel Alves (QA).",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/60",
+      "created_at": "2026-12-11T15:02:18Z",
+      "updated_at": "2026-12-11T15:02:18Z",
+      "user": {
+        "login": "arturitoh"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 59,
       "title": "Problemas na estrutura e no funcionamento do banco de dados.",
