@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Noite",
-  "updatedAt": "2026-12-11T15:00:01.191Z",
-  "total": 54,
+  "updatedAt": "2026-12-11T15:01:25.376Z",
+  "total": 55,
   "issues": [
+    {
+      "number": 59,
+      "title": "Problemas na estrutura e no funcionamento do banco de dados.",
+      "body": "### Equipe / Projeto\n\nP1 - Conecta Serviços (Equipe E4)\n\n### Risco (O que pode dar errado)\n\nRisco de falhas na modelagem, estrutura ou desempenho do banco de dados, comprometendo a integridade dos dados, a estabilidade do sistema e os prazos de entrega.\n\n### Causa e consequência\n\nCausa: Dificuldades na definição dos relacionamentos entre usuários, prestadores, serviços, avaliações e solicitações.\n\nConsequência: Inconsistências nos registros, dificuldade para recuperar informações e falhas nas funcionalidades que dependem do banco.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO aplicativo depende do armazenamento e da consulta de informações relacionadas aos usuários e aos serviços. Erros na modelagem podem afetar diversas funcionalidades e exigir alterações significativas durante o desenvolvimento.\n\n### Ação preventiva / Resposta ao risco\n\nAção preventiva: Planejar e revisar a estrutura do banco de dados antes da implementação, realizar testes de consultas e manter cópias de segurança dos dados.\n\nResposta ao risco: Caso sejam identificadas inconsistências, corrigir a modelagem ou as consultas afetadas, revisar os registros e restaurar cópias de segurança quando necessário.\n\n### Responsável pelo acompanhamento\n\nMarcelo Alisson (Backend).",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Noite/issues/59",
+      "created_at": "2026-12-11T15:01:10Z",
+      "updated_at": "2026-12-11T15:01:10Z",
+      "user": {
+        "login": "arturitoh"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 58,
       "title": "Falhas na comunicação e integração entre frontend e backend.",
